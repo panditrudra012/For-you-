@@ -114,6 +114,8 @@ music.volume = 0.7;
   document.getElementById('player').style.display='flex';
   resize();
   try{
+   music.pause();
+music.currentTime = 0;
    await video.play();
    draw();
   }catch(e){
